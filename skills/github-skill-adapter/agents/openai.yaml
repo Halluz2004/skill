@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Skill Adapter"
+  short_description: "适配、安装并验证 GitHub 第三方 skills"
+  default_prompt: "Use $github-skill-adapter to inspect a GitHub skill repo, adapt it for Codex, install it, and validate it with a minimal real test."
